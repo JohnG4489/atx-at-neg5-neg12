@@ -1,0 +1,7 @@
+﻿Comment,Designator,Footprint,Manufacturer,Manufacturer Part Number,Quantity
+TMR 6-1211,U1,"SIP-8 (7 pins), 21.8 x 9.1 mm",TRACO POWER,TMR 6-1211,1
+TMR 12-2412WI,U2,"SIP module, 22 x 9.6 mm, 6 pins + 2 tabs",TRACO POWER,TMR 12-2412WI,1
+045201.5MRL,F1,2410 (6125),Littelfuse,045201.5MRL,1
+045202.5MRL,F2,2410 (6125),Littelfuse,045202.5MRL,1
+10uF 25V X7R,C1,0805 (2012M),Samsung Electro-Mechanics,CL21B106KAYQNNE,1
+10uF 16V X7R,C2,0805 (2012M),Samsung Electro-Mechanics,CL21B106KOQNNNE,1

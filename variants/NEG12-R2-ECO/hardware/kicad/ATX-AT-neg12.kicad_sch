@@ -1,0 +1,1653 @@
+(kicad_sch
+  (version 20231120)
+  (generator "atx_at_amiga")
+  (generator_version "8.0")
+  (uuid "4abe309d-d8c0-5136-bafb-58a515f9ea9c")
+  (paper "A4")
+  (title_block
+    (title "ATX to AT - negative 12 V converter")
+    (date "2026-11-29")
+    (rev "NEG12-R2-ECO")
+    (comment 1 "3 top-side components; negative rail conversion only")
+  )
+  (lib_symbols
+    (symbol "ATX_AT_R9:CapMLCC"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0) hide
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "10uF 25V X7R"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "ATX_AT_R9:C_0805_X7R"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (symbol "CapMLCC_0_1"
+        (polyline
+          (pts
+            (xy -0.508 -1.778)
+            (xy -0.508 1.778)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.508 -1.778)
+            (xy 0.508 1.778)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "CapMLCC_1_1"
+        (pin passive line
+          (at -5.08 0 0)
+          (length 4.572)
+          (name "~"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 5.08 0 180)
+          (length 4.572)
+          (name "~"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "ATX_AT_R9:DC12"
+      (pin_names
+        (offset 0.508)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "DC12"
+        (at 0 -13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Description" "Module negative converter: pin 6 is the common reference, pin 7 is the driven negative rail. Input supplies marked with flags."
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (symbol "DC12_0_1"
+        (rectangle
+          (start -15.24 11.43)
+          (end 15.24 -16.51)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "DC12_1_1"
+        (pin power_in line
+          (at -20.32 7.62 0)
+          (length 5.08)
+          (name "-VIN"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at -20.32 2.54 0)
+          (length 5.08)
+          (name "+VIN"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at -20.32 -2.54 0)
+          (length 5.08)
+          (name "REMOTE"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 20.32 7.62 180)
+          (length 5.08)
+          (name "+VOUT"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+        (pin power_out line
+          (at 20.32 2.54 180)
+          (length 5.08)
+          (name "-VOUT"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "7"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+        (pin no_connect line
+          (at 20.32 -2.54 180)
+          (length 5.08)
+          (name "NC"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "8"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 20.32 -7.62 180)
+          (length 5.08)
+          (name "CASE"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "9"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 20.32 -12.7 180)
+          (length 5.08)
+          (name "CASE"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "12"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "ATX_AT_R9:Fuse"
+      (pin_names
+        (offset 0.508)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "F"
+        (at 0 13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Fuse"
+        (at 0 -13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Description" "Module negative converter: pin 6 is the common reference, pin 7 is the driven negative rail. Input supplies marked with flags."
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (symbol "Fuse_0_1"
+        (rectangle
+          (start -5.08 1.27)
+          (end 5.08 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Fuse_1_1"
+        (pin passive line
+          (at -10.16 0 0)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 10.16 0 180)
+          (length 5.08)
+          (name "~"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "ATX_AT_R9:Wire"
+      (pin_names
+        (offset 0.508)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Wire"
+        (at 0 -13.97 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Description" "Module negative converter: pin 6 is the common reference, pin 7 is the driven negative rail. Input supplies marked with flags."
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (symbol "Wire_0_1"
+        (rectangle
+          (start -2.54 1.27)
+          (end 2.54 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Wire_1_1"
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "ATX_AT_R9:SupplyFlag"
+      (power)
+      (pin_numbers hide)
+      (pin_names
+        (offset 0) hide
+      )
+      (exclude_from_sim no)
+      (in_bom no)
+      (on_board no)
+      (property "Reference" "#FLG"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Value" "PWR_FLAG"
+        (at 0 4.064 0)
+        (effects
+          (font
+            (size 1.0 1.0)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          ) hide
+        )
+      )
+      (symbol "SupplyFlag_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.27 2.032)
+            (xy 0 2.794)
+            (xy 1.27 2.032)
+            (xy 0 1.27)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "SupplyFlag_1_1"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name "pwr"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:DC12")
+    (at 147.32 63.5 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "05db5c5a-e7ca-5432-8ab2-e75dac303853")
+    (property "Reference" "U2"
+      (at 147.32 46.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "TMR 12-2412WI"
+      (at 147.32 49.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "ATX_AT_R9:U2"
+      (at 147.32 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 147.32 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "39c9ed93-4a92-53fe-8d1e-c5b5aee703d2")
+    )
+    (pin "2"
+      (uuid "772defb4-bc5d-5942-9019-16498468495b")
+    )
+    (pin "3"
+      (uuid "1a110173-2598-5618-99ed-720d6339fb81")
+    )
+    (pin "6"
+      (uuid "1463ffa1-1d19-5d5f-b697-48f6a5e9337c")
+    )
+    (pin "7"
+      (uuid "24afaa4a-3be3-5353-bd03-1e82db19755c")
+    )
+    (pin "8"
+      (uuid "1e813734-a3f7-5657-8d3b-5ed6b54bdbcf")
+    )
+    (pin "9"
+      (uuid "3df07f05-1afe-5dab-b1e9-93023cef44d1")
+    )
+    (pin "12"
+      (uuid "7e794dfa-74c0-5947-8b5e-57b7a16c6142")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "U2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 127.0 55.88)
+      (xy 121.92 55.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f1fd4c78-6f59-5a45-b3af-34e450a534da")
+  )
+  (global_label "GND"
+    (shape passive)
+    (at 121.92 55.88 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "d5c4e612-e143-558d-b4a4-5247b44ea255")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 121.92 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 127.0 60.96)
+      (xy 121.92 60.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "46c6e527-d8fd-58db-b868-40003e6cff8b")
+  )
+  (global_label "F2_OUT"
+    (shape passive)
+    (at 121.92 60.96 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "2d13ffdd-0a5e-550a-8d20-b2e03eca487b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 121.92 60.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (no_connect
+    (at 127.0 66.04)
+    (uuid "66459ad2-6dbf-509f-882c-eeb3d058ab35")
+  )
+  (wire
+    (pts
+      (xy 167.64 55.88)
+      (xy 172.72 55.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "37b61067-55e1-5589-9e11-54642add9e50")
+  )
+  (global_label "GND"
+    (shape passive)
+    (at 172.72 55.88 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "6e553aea-7555-54be-bf07-ffaee34b22df")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 167.64 60.96)
+      (xy 172.72 60.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "49da2b38-601a-558a-8e30-f075709c70bc")
+  )
+  (global_label "NEG12"
+    (shape passive)
+    (at 172.72 60.96 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "d42c854f-eefe-5c98-aa80-d4de94e2d155")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 60.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (no_connect
+    (at 167.64 66.04)
+    (uuid "5e28237a-bced-5a08-b2a9-0e31f19dddf9")
+  )
+  (wire
+    (pts
+      (xy 167.64 71.12)
+      (xy 172.72 71.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6f31e1fd-2366-5dcb-95e1-af80abe960fa")
+  )
+  (global_label "CASE_FLOAT"
+    (shape passive)
+    (at 172.72 71.12 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "49f4bb68-f3fa-5d49-bc20-e3ce6c1159c5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 167.64 76.2)
+      (xy 172.72 76.2)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2cd5e265-1b8e-5578-87e2-24388f937fc8")
+  )
+  (global_label "CASE_FLOAT"
+    (shape passive)
+    (at 172.72 76.2 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "858fb60a-8263-54c8-91f7-c6fb62eaa69a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:Fuse")
+    (at 58.42 63.5 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7cf66fd2-4724-5c0a-976e-c2097821f7cd")
+    (property "Reference" "F2"
+      (at 58.42 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "045202.5MRL"
+      (at 58.42 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "ATX_AT_R9:F2"
+      (at 58.42 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 58.42 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "9563ce47-1ee2-587c-b79e-c27794e10272")
+    )
+    (pin "2"
+      (uuid "82b1b85a-4a44-5b5e-9a23-a2c35517fa38")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "F2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 48.26 63.5)
+      (xy 43.18 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "9af9cf74-02a0-56a0-af92-a3c771f59dfd")
+  )
+  (global_label "VIN"
+    (shape passive)
+    (at 43.18 63.5 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "f348c79c-312d-5241-a433-482d96ad2840")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 63.5 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 68.58 63.5)
+      (xy 73.66 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "143a6ec7-9c0a-5cc2-8e63-3acccc561847")
+  )
+  (global_label "F2_OUT"
+    (shape passive)
+    (at 73.66 63.5 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "fcc86d1c-04e7-5e1e-8398-155eade8530b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 73.66 63.5 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:Wire")
+    (at 30.48 30.48 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "766f469d-d77a-5cd0-a284-6eb537ccea45")
+    (property "Reference" "J1"
+      (at 30.48 25.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "VIN"
+      (at 30.48 27.939999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "ATX_AT_R9:J1"
+      (at 30.48 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 30.48 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "1fc6c61d-f8e2-54e4-8c24-2bae7fe4759c")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "J1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 35.56 30.48)
+      (xy 40.64 30.48)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "3af96370-1d10-525d-98ef-fa4259c7aa70")
+  )
+  (global_label "VIN"
+    (shape passive)
+    (at 40.64 30.48 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "7e4cee94-e4d9-5654-8f34-12776529b12c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 30.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:Wire")
+    (at 86.36 30.48 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2c8894e1-fd49-5cf5-ac71-dd723bd3c48d")
+    (property "Reference" "J2"
+      (at 86.36 25.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "GND"
+      (at 86.36 27.939999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "ATX_AT_R9:J2"
+      (at 86.36 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 86.36 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "e0ccd5f6-480b-58e5-a5b3-9d7e326a9c87")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "J2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 91.44 30.48)
+      (xy 96.52 30.48)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "97647a3c-c56f-50f0-8137-7992cd8ad297")
+  )
+  (global_label "GND"
+    (shape passive)
+    (at 96.52 30.48 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "e078cb62-dd25-5e5b-8336-c7325ce03d67")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 96.52 30.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:Wire")
+    (at 182.88 30.48 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ef4537f9-de39-51a3-9ede-c3cbd01866e6")
+    (property "Reference" "J4"
+      (at 182.88 25.4 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "NEG12"
+      (at 182.88 27.939999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "ATX_AT_R9:J4"
+      (at 182.88 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 182.88 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "83eefe50-5666-5704-8bac-7e8702084c49")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "J4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 187.96 30.48)
+      (xy 193.04 30.48)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "170a15bd-162e-55fd-bba9-9631007f4286")
+  )
+  (global_label "NEG12"
+    (shape passive)
+    (at 193.04 30.48 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "5f0b41f9-4bcb-50df-b642-8cb3f8f5561a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 193.04 30.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:SupplyFlag")
+    (at 45.72 40.64 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "5ca35dd1-2d2b-532a-84f3-4e8c8fbed9e2")
+    (property "Reference" "#FLG001"
+      (at 45.72 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Value" "PWR_FLAG"
+      (at 45.72 36.576 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 45.72 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 45.72 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "f6dcea97-076d-5640-b6ca-22a859e4b0b0")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "#FLG001")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 45.72 40.64)
+      (xy 50.8 40.64)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f98f6d64-1979-5771-8704-2526cf3cba37")
+  )
+  (global_label "VIN"
+    (shape passive)
+    (at 50.8 40.64 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "b473b394-1389-5db5-844c-bd191cdb5f48")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 50.8 40.64 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:SupplyFlag")
+    (at 106.68 40.64 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "5ad6bbf0-d613-5032-9010-238fccfb0a5c")
+    (property "Reference" "#FLG002"
+      (at 106.68 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Value" "PWR_FLAG"
+      (at 106.68 36.576 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 106.68 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 106.68 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "cf31938e-0357-5198-8407-b1f48fd484fc")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "#FLG002")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 106.68 40.64)
+      (xy 111.76 40.64)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "a4522625-6c96-5426-99fb-7770937c65f5")
+  )
+  (global_label "GND"
+    (shape passive)
+    (at 111.76 40.64 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "77f6317a-7caf-5759-8d4e-9ee6b1aeb09f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 111.76 40.64 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:SupplyFlag")
+    (at 175.26 40.64 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "54068d2a-2ec2-5785-bbd9-26c61d38013a")
+    (property "Reference" "#FLG004"
+      (at 175.26 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Value" "PWR_FLAG"
+      (at 175.26 36.576 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 175.26 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" ""
+      (at 175.26 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "52c93b22-ddf6-59af-9cf8-785df1254eb5")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "#FLG004")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 175.26 40.64)
+      (xy 180.34 40.64)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "276338f3-c6b1-558d-8899-79650541cc29")
+  )
+  (global_label "F2_OUT"
+    (shape passive)
+    (at 180.34 40.64 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "f078dbb8-d9e6-5eb4-8581-a65998ef71a2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 180.34 40.64 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        ) hide
+      )
+    )
+  )
+  (symbol
+    (lib_id "ATX_AT_R9:CapMLCC")
+    (at 222.25 63.5 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "733054b0-766b-588d-9bac-11323135185d")
+    (property "Reference" "C1"
+      (at 222.25 56.12 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "10uF 25V X7R"
+      (at 222.25 58.62 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "ATX_AT_R9:C_0805_X7R"
+      (at 222.25 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL21B106KAYQNN"
+      (at 222.25 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 222.25 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (property "MPN" "CL21B106KAYQNNE"
+      (at 222.25 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        ) hide
+      )
+    )
+    (pin "1"
+      (uuid "698e2f43-2775-58b3-a1ec-1210ff1253d9")
+    )
+    (pin "2"
+      (uuid "5a8ad5c7-a481-5804-bdb1-56d524483e1a")
+    )
+    (instances
+      (project "ATX-AT-neg12"
+        (path "/4abe309d-d8c0-5136-bafb-58a515f9ea9c"
+          (reference "C1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 217.17 63.5)
+      (xy 212.09 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d886c25a-95ea-5f5b-b5b4-ff0587935545")
+  )
+  (global_label "NEG12"
+    (shape passive)
+    (at 212.09 63.5 180)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify right)
+    )
+    (uuid "8b44c219-f160-58ed-ac93-71c8e26fbd35")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 212.09 63.5 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 227.33 63.5)
+      (xy 232.41 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "7729a9a5-23a5-5811-92ec-b7c3e8dacba9")
+  )
+  (global_label "GND"
+    (shape passive)
+    (at 232.41 63.5 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "a7f5cc8c-a45b-5aae-aad1-356ecfa1155f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 232.41 63.5 0)
+      (effects
+        (font
+          (size 1 1)
+        ) hide
+      )
+    )
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+  (text "F2: Littelfuse 045202.5MRL, 2.5 A time-delay. C1: 10 uF / 25 V X7R."
+    (at 25.4 104.14 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "7eb43528-afe2-4432-a392-b6cc443724e0")
+  )
+  (text "U2: pins 1 and 6 at GND; pin 7 generates -12 V; Remote and NC left open."
+    (at 25.4 109.22 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "3f1f4e10-fb36-4b3f-a638-a34f213842fc")
+  )
+  (text "CASE_FLOAT: electrically floating thermal copper, never connect to GND."
+    (at 25.4 114.3 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "a96d6bca-4625-4575-808b-5cee1079469e")
+  )
+  (text "No -5 V rail. Isolate the native ATX negative rails; P9-3 is not connected."
+    (at 25.4 119.38 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "ba5baf9f-e552-4f20-b0fc-34ee4e7c2158")
+  )
+  (text "CAO checks are not an electrical system release. See qualification report."
+    (at 25.4 124.46 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left)
+    )
+    (uuid "c196593b-84a0-4b7b-99c0-d0160ed52302")
+  )
+)

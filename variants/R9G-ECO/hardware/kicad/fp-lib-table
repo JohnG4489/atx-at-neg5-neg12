@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "ATX_AT_R9") (type "KiCad") (uri "${KIPRJMOD}/ATX_AT_R9.pretty") (options "") (descr "R7 local footprints")))
